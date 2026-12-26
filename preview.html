@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新聞 JSON 預覽 | RAMBLER DAILY</title><meta name="robots" content="noindex,nofollow">
+<style>body{font-family:Georgia,serif;background:#171410;color:#efe3c2;margin:0;padding:24px}pre{white-space:pre-wrap;word-break:break-word;background:#262017;padding:16px;border:1px solid #cbbd93}a{color:#e8dcc0}button{font:inherit;padding:6px 14px;cursor:pointer}</style></head>
+<body><h1>新聞 JSON 預覽</h1><p id="meta">載入中…</p>
+<p><a href="./">看報紙</a> · <a href="data/latest.json">原始 JSON</a> · <button onclick="navigator.clipboard.writeText(document.getElementById('json').textContent)">複製 JSON</button></p>
+<pre id="json"></pre>
+<script>fetch('data/latest.json').then(r=>r.json()).then(j=>{
+document.getElementById('meta').textContent=j.issue.date+' · '+j.pages.length+' 版 · '+j.pages.flatMap(p=>p.articles).length+' 篇 · 狀態 '+(j.issue.status||'draft');
+document.getElementById('json').textContent=JSON.stringify(j,null,2);})
+.catch(e=>document.getElementById('meta').textContent='載入失敗 '+e.message);</script></body></html>

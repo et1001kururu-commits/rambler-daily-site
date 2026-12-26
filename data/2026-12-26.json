@@ -1,0 +1,185 @@
+{
+  "ads": [
+    {
+      "bodyZh": "一瓶寫盡天下事",
+      "headlineEn": "RAMBLER INK",
+      "headlineZh": "漫遊者墨水",
+      "id": "ad1",
+      "label": "廣告"
+    }
+  ],
+  "issue": {
+    "date": "2026-12-26",
+    "edition": "SPECIAL EDITION",
+    "no": 453,
+    "price": "Price One Yuan",
+    "publishedAt": "2026-12-26T07:00:00+08:00",
+    "status": "sample",
+    "vol": 1,
+    "weatherEn": "COLD WAVE · SNOW",
+    "weatherZh": "寒流 · 山區降雪"
+  },
+  "meta": {
+    "generatedBy": "sample",
+    "note": "架構範例資料，不是正式出刊內容",
+    "reviewed": false
+  },
+  "pages": [
+    {
+      "articles": [
+        {
+          "bodyEn": [
+            "Congress passed the chip export law and the president said he will sign it. A 150-day buffer and a 90-day waiver apply to some items."
+          ],
+          "bodyZh": [
+            "美國國會通過晶片出口管制法案，總統表示將簽署。法案設150天緩衝期，部分品項另有90天豁免。",
+            "台廠受影響程度依客戶與產品組合而異，業者表示仍在評估。北京方面警告將採取反制措施。"
+          ],
+          "dekZh": "北京警告反制，台廠壓力看客戶與產品組合",
+          "headlineEn": "TRUMP TO SIGN THE CHIP LAW",
+          "headlineZh": "川普允簽最嚴晶片管制法",
+          "id": "lead",
+          "image": null,
+          "kickerEn": "INTERNATIONAL DESK · TODAY'S HEADLINE",
+          "slot": "lead",
+          "sources": [
+            {
+              "name": "範例來源（正式出刊須換當日原文）",
+              "url": "https://example.com/"
+            }
+          ]
+        },
+        {
+          "bodyEn": [
+            "Snow fell on Taipingsan at dawn. Mountain roads may require snow chains."
+          ],
+          "bodyZh": [
+            "太平山清晨降雪，山區道路視路況開放或限加掛雪鏈。氣象單位發布18縣市低溫特報。"
+          ],
+          "dekZh": "清晨低溫特報6度",
+          "headlineEn": "SNOW ON TAIPINGSAN",
+          "headlineZh": "太平山下雪了",
+          "id": "snow",
+          "image": null,
+          "kickerEn": "LIFE DESK",
+          "slot": "side",
+          "sources": [
+            {
+              "name": "範例來源",
+              "url": "https://example.com/"
+            }
+          ]
+        },
+        {
+          "bodyEn": [
+            "Speaker results are in for 22 cities and counties."
+          ],
+          "bodyZh": [
+            "22縣市議長選舉結果出爐，國民黨14席、民進黨3席、無黨籍5席。"
+          ],
+          "dekZh": "議長藍14席、綠3席、無黨籍5席",
+          "headlineEn": "SPEAKERS DECIDED IN 22 CITIES",
+          "headlineZh": "22縣市議長結果出爐",
+          "id": "council",
+          "image": null,
+          "kickerEn": "POLITICS DESK",
+          "slot": "side",
+          "sources": [
+            {
+              "name": "範例來源",
+              "url": "https://example.com/"
+            }
+          ]
+        }
+      ],
+      "folioEn": "FRONT PAGE",
+      "folioZh": "頭版",
+      "id": "front"
+    },
+    {
+      "articles": [
+        {
+          "bodyEn": [
+            "Sample page."
+          ],
+          "bodyZh": [
+            "此頁為架構範例。正式出刊時，每篇須附當日來源、客觀狀態陳述、阿拉伯數字。"
+          ],
+          "dekZh": "",
+          "headlineEn": "THE DAY IN BRIEF",
+          "headlineZh": "要聞摘要",
+          "id": "p2a",
+          "image": null,
+          "kickerEn": "NEWS",
+          "slot": "main",
+          "sources": [
+            {
+              "name": "範例來源",
+              "url": "https://example.com/"
+            }
+          ]
+        }
+      ],
+      "folioEn": "NEWS",
+      "folioZh": "要聞",
+      "id": "page2"
+    },
+    {
+      "articles": [
+        {
+          "bodyEn": [
+            "Cold warnings cover 18 counties."
+          ],
+          "bodyZh": [
+            "醫療單位提醒，低溫期間出現胸悶、心悸，或微笑、舉手、說話困難等中風徵兆，可撥打119。"
+          ],
+          "dekZh": "",
+          "headlineEn": "COLD ACROSS 18 COUNTIES",
+          "headlineZh": "18縣市低溫特報",
+          "id": "p3a",
+          "image": null,
+          "kickerEn": "LIFE",
+          "slot": "main",
+          "sources": [
+            {
+              "name": "範例來源",
+              "url": "https://example.com/"
+            }
+          ]
+        }
+      ],
+      "folioEn": "LIFE · SOCIETY",
+      "folioZh": "生活・社會",
+      "id": "page3"
+    },
+    {
+      "articles": [
+        {
+          "bodyEn": [
+            "The deadlines will decide the law's real reach."
+          ],
+          "bodyZh": [
+            "150天緩衝與90天豁免，把爭議推到期限屆滿時。期限如何執行，將決定法案的實際範圍。"
+          ],
+          "dekZh": "簽的是法，留的是門",
+          "headlineEn": "HOW WIDE THE DOOR?",
+          "headlineZh": "門開多大，幾個月見分曉",
+          "id": "p4a",
+          "image": null,
+          "kickerEn": "EDITORIAL",
+          "slot": "main",
+          "sources": [
+            {
+              "name": "範例來源",
+              "url": "https://example.com/"
+            }
+          ]
+        }
+      ],
+      "folioEn": "EDITORIAL",
+      "folioZh": "社論",
+      "id": "page4"
+    }
+  ],
+  "schemaVersion": 1
+}

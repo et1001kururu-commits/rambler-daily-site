@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /rambler-daily-site/preview.html
+Sitemap: https://et1001kururu-commits.github.io/rambler-daily-site/sitemap.xml
